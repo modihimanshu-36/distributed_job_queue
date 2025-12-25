@@ -1,0 +1,3 @@
+- 25/12/2025
+- This project is an GO implementeation of a distribiuted job queue
+- We will also be scheduling the jobs based on worker availability
